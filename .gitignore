@@ -1,0 +1,16 @@
+# Sensitive Credentials
+credentials.json
+token.pickle
+
+# Output Files
+*.csv
+gdrive_output.csv
+output.csv
+
+# Python Artifacts
+__pycache__/
+*.pyc
+
+# OS Files
+.DS_Store
+Thumbs.db
